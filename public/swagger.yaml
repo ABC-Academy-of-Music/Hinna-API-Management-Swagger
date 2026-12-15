@@ -29,14 +29,14 @@ info:
     - Any Hinna repository is updated (push/PR merge)
     - Periodic scans detect new endpoints
     - Manual triggers are executed
-  version: 2.0.1469
+  version: 2.0.1470
   contact:
     name: Hinna Development Team
     url: https://github.com/ABC-Academy-of-Music
   license:
     name: MIT
     url: https://opensource.org/licenses/MIT
-  x-lastUpdated: '2026-12-14T07:30:15.905Z'
+  x-lastUpdated: '2026-12-15T09:47:32.639Z'
 servers:
   - url: https://api.hinna.dev
     description: Production server
